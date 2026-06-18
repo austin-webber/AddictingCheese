@@ -1,3 +1,6 @@
+# Mac folder file
+.ds_store
+
 # Godot 4+ specific ignores
 .godot/
 .nomedia
