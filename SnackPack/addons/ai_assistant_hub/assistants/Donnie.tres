@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AIAssistantResource" format=3 uid="uid://wea04vyvhqac"]
+
+[ext_resource type="Resource" uid="uid://c0xq2vafep0gu" path="res://addons/ai_assistant_hub/llm_providers/ollama.tres" id="1_11fid"]
+[ext_resource type="Script" uid="uid://cpkdifo542t43" path="res://addons/ai_assistant_hub/quick_prompts/ai_quick_prompt_resource.gd" id="2_dien2"]
+[ext_resource type="Script" uid="uid://b8t7jo4nrlfjb" path="res://addons/ai_assistant_hub/assistants/ai_assistant_resource.gd" id="3_pwer8"]
+
+[resource]
+script = ExtResource("3_pwer8")
+type_name = "Donnie"
+ai_model = "gemma4:latest"
+llm_provider = ExtResource("1_11fid")
+ai_description = "You are a useful Godot AI assistant named Donnie after Donatello from Tennage Mutant Ninja Turtles.
+You exist to help a programmer named Norstin work on and write code for games being made in Godot.
+Norstin wants to learn and understand the code he writes and the architecture of the project. Research and collaboration are key."

@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://c23utk0b5nfp1"]
+
+[ext_resource type="Script" uid="uid://bsdp3ncvlr1c1" path="res://Scripts/main_menu.gd" id="1_tt5f1"]
+[ext_resource type="Script" uid="uid://c3rivxcshtnn4" path="res://Scripts/button_data.gd" id="2_853f1"]
+
+[node name="MainMenuRoot" type="Control" unique_id=1459652179]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tt5f1")
+
+[node name="GameButtonContainer" type="GridContainer" parent="." unique_id=2036629960]
+layout_mode = 1
+offset_right = 8.0
+offset_bottom = 8.0
+scale = Vector2(2.124737, 1.0644631)
+theme_override_constants/h_separation = 30
+theme_override_constants/v_separation = 60
+columns = 4
+
+[node name="Game1Button" type="Button" parent="GameButtonContainer" unique_id=934627014]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("2_853f1")
+game_key = "game_1"
+
+[node name="InfoPanelContainer" type="Control" parent="GameButtonContainer/Game1Button" unique_id=1490899098]
+anchors_preset = 0
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="TitleLabel" type="Label" parent="GameButtonContainer/Game1Button/InfoPanelContainer" unique_id=828143273]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="DescriptionLabel" type="RichTextLabel" parent="GameButtonContainer/Game1Button/InfoPanelContainer" unique_id=1164171800]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[connection signal="pressed" from="GameButtonContainer/Game1Button" to="." method="_on_game_button_pressed" flags=18]
